@@ -56,8 +56,9 @@ class TabNavigator extends StatelessWidget {
     return Navigator(
       key: navigatorKey,
       initialRoute: initialRoute,
-      onGenerateInitialRoutes: (navigator, initialRouteName) =>
-          [_onGenerateRoute(RouteSettings(name: initialRouteName))],
+      onGenerateInitialRoutes: (navigator, initialRouteName) => [
+        _onGenerateRoute(RouteSettings(name: initialRouteName)),
+      ],
       onGenerateRoute: _onGenerateRoute,
     );
   }

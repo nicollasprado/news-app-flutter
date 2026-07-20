@@ -57,7 +57,7 @@ class NewsDetailScreen extends StatelessWidget {
         builder: (context, _) {
           final bool fav = favoritesStore.isFavorite(article.id);
           return FloatingActionButton.extended(
-            onPressed: () => favoritesStore.toggle(article.id),
+            onPressed: () => favoritesStore.toggle(article),
             icon: Icon(fav ? Icons.bookmark : Icons.bookmark_border),
             label: Text(fav ? 'Salvo' : 'Salvar'),
           );

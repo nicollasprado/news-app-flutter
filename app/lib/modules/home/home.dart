@@ -7,12 +7,6 @@ import 'package:app/modules/home/HomepageSectionList.dart';
 import 'package:app/modules/home/news_card.dart';
 import 'package:flutter/material.dart';
 
-/// Root screen of the Início tab — the news feed.
-///
-/// Tapping a card pushes the detail screen onto this tab's nested navigator
-/// with the [Article] as named-route arguments (req #4) and awaits a result
-/// (req #5). [onMenuTap] opens the shared Drawer; [onOpenFavorites] jumps to
-/// the Favoritos tab.
 class HomePage extends StatelessWidget {
   final VoidCallback onMenuTap;
   final VoidCallback onOpenFavorites;
@@ -73,8 +67,7 @@ class HomePage extends StatelessWidget {
                         imageUrl: article.imageUrl,
                         isFavorite: favoritesStore.isFavorite(article.id),
                         onTap: () => _openArticle(context, article),
-                        onToggleFavorite: () =>
-                            favoritesStore.toggle(article.id),
+                        onToggleFavorite: () => favoritesStore.toggle(article),
                       );
                     },
                   );

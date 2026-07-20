@@ -1,11 +1,6 @@
 import 'package:app/app/routes.dart';
 import 'package:flutter/material.dart';
 
-/// Complementary actions shared across all tabs (requirement #2).
-///
-/// Every action targets the ROOT navigator (`rootNavigator: true`) so that
-/// Settings is pushed *over* the bottom bar and Logout replaces the whole
-/// shell — not just the current tab's nested navigator.
 class AppDrawer extends StatelessWidget {
   const AppDrawer({super.key});
 

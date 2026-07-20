@@ -23,9 +23,9 @@ class _ProfileScreenState extends State<ProfileScreen> {
     if (!mounted) return;
     if (result is String && result.isNotEmpty) {
       setState(() => _name = result);
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('Nome atualizado para "$result"')),
-      );
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(SnackBar(content: Text('Nome atualizado para "$result"')));
     }
   }
 

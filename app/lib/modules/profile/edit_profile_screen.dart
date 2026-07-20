@@ -1,8 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// Receives the current name via route arguments (requirement #4) and returns
-/// the edited name to the previous screen with `Navigator.pop(value)`
-/// (requirement #5).
 class EditProfileScreen extends StatefulWidget {
   final String currentName;
 
